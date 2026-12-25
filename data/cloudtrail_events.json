@@ -1,0 +1,27 @@
+
+[
+  {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "userName": "TestUser",
+    "eventStatus": "Success"
+  },
+  {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeVolumes",
+    "userName": "TestUser",
+    "eventStatus": "Success"
+  },
+  {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeTags",
+    "userName": "TestUser",
+    "eventStatus": "Success"
+  },
+  {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "userName": "TestUser",
+    "eventStatus": "Success"
+  }
+]
