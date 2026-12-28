@@ -1,0 +1,29 @@
+{
+  "user": "TestUser",
+  "role": "EC2 Administrator",
+  "total_events": 4,
+  "user_events": 4,
+  "successful_events": 4,
+  "used_permissions": [
+    "ec2:DescribeInstances",
+    "ec2:DescribeTags",
+    "ec2:DescribeVolumes"
+  ],
+  "current_allowed_actions": [
+    "ec2:*"
+  ],
+  "used_permissions_covered_by_current_policy": [
+    "ec2:DescribeInstances",
+    "ec2:DescribeTags",
+    "ec2:DescribeVolumes"
+  ],
+  "used_permissions_not_covered_by_current_policy": [],
+  "broad_permissions_detected": true,
+  "excessive_permissions_finding": "The current policy uses a wildcard action and is broader than the permissions observed in the supplied logs.",
+  "recommended_permissions_for_review": [
+    "ec2:DescribeInstances",
+    "ec2:DescribeTags",
+    "ec2:DescribeVolumes"
+  ],
+  "limitation": "CloudTrail logs show activity during the recorded period only. An action not seen in these logs is not automatically proven unnecessary. Confirm business requirements before removing permissions."
+}

@@ -2,11 +2,11 @@
 import json
 
 # Read the user's current IAM policy
-with open("data/user_policy.json", "r") as file:
+with open("user_policy.json", "r", encoding="utf-8") as file:
     user_data = json.load(file)
 
 # Read simulated CloudTrail events
-with open("data/cloudtrail_events.json", "r") as file:
+with open("cloudtrail_events.json", "r", encoding="utf-8") as file:
     events = json.load(file)
 
 # Extract successful actions for our test user
