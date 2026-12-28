@@ -1,0 +1,32 @@
+[
+    {
+        "action": "ec2:DescribeInstances",
+        "before": true,
+        "after": true
+    },
+    {
+        "action": "ec2:DescribeTags",
+        "before": true,
+        "after": true
+    },
+    {
+        "action": "ec2:DescribeVolumes",
+        "before": true,
+        "after": true
+    },
+    {
+        "action": "ec2:RunInstances",
+        "before": true,
+        "after": false
+    },
+    {
+        "action": "ec2:TerminateInstances",
+        "before": true,
+        "after": false
+    },
+    {
+        "action": "ec2:DeleteVolume",
+        "before": true,
+        "after": false
+    }
+]
