@@ -2,8 +2,8 @@ import json
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
-POLICY_FILE = BASE_DIR / "user_policy.json"
-EVENTS_FILE = BASE_DIR / "cloudtrail_events.json"
+POLICY_FILE = BASE_DIR / "data" / "user_policy.json"
+EVENTS_FILE = BASE_DIR / "data" / "cloudtrail_events.json"
 RESULTS_FILE = BASE_DIR / "audit_results.json"
 REPORT_FILE = BASE_DIR / "audit_report.md"
 
