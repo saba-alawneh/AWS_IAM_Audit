@@ -15,11 +15,12 @@ The project aims to demonstrate the implementation of IAM permissions and access
 - Python
 - AWS IAM Concepts
 - JSON Policies
+  
+#### Team Members
+1. Saba Ahmad
+2. Leen Ayman
+3. Tahani Jamal
 
-## Team Members
-- [Team Member 1]
-- [Team Member 2]
-- [Team Member 3]
 
 ## Project Type
 University Cybersecurity Project
