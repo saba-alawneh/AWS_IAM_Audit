@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 # Project data folder
-DATA_DIR = Path(__file__).resolve().parent
+DATA_DIR = Path(__file__).resolve().parent / "data"
 
 POLICY_FILE = DATA_DIR / "user_policy.json"
 EVENTS_FILE = DATA_DIR / "cloudtrail_events.json"
